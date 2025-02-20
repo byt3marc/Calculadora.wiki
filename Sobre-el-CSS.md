@@ -1,6 +1,6 @@
 ###
 
-<h1>El inicio del sufrimiento 🤬</h1>
+<h1>El sufrimiento de CSS 🤬</h1>
 
 <p>Como a mi no me gusta hacer CSS, el diseño es simple y puede que no este bien optimizado, pero intente hacerlo lo mejor que pude: <br><br>Esta se compone de:</p>
 
